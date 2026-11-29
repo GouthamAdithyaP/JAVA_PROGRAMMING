@@ -4,6 +4,8 @@ import java.util.Scanner;
 
 public class question10 {
 
+    
+
     public static int sumDigits1(int number) {
         int sum = 0;
         while (number > 0) {
@@ -37,4 +39,6 @@ public class question10 {
         System.out.println("Sum of digits: " + result);
         scanner.close();
     }
+
+    
 }
