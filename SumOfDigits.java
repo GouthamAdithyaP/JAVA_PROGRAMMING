@@ -13,6 +13,8 @@ public class question10 {
         return sum;
     }
 
+
+    
     public static int sumDigits2(int number) {
         if (number == 0) {
             return 0;
@@ -20,6 +22,8 @@ public class question10 {
         return number % 10 + sumDigits2(number / 10);
     }
 
+
+    
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int number;
