@@ -14,6 +14,8 @@ public class question10 {
     }
 
 
+
+    
     
     public static int sumDigits2(int number) {
         if (number == 0) {
@@ -23,6 +25,8 @@ public class question10 {
     }
 
 
+
+    
     
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
